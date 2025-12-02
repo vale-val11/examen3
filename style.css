@@ -1,0 +1,39 @@
+h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+label{
+    font-family: Arial, Helvetica, sans-serif;
+}
+label {display: block;}
+
+input [type=text], select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid white;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input [type=submit]{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: aliceblue;
+    color: blanchedalmond;
+}
+
+input [type=submit]:hover{
+    background-color: green;
+}
+
+form{
+    border-radius: 5px;
+    background-color: white;
+    padding: 20px;
+    margin: 0;
+}
